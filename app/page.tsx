@@ -7,7 +7,6 @@ import { Fragment, useEffect, useRef } from "react";
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import { apps } from "@/config/apps";
-import Loader from "./_components/Loader";
 import { HEART_PATH, Timers, imeType, runLoader, startSlides, type ImeSegment } from "@/lib/intro";
 import "./home.css";
 
@@ -54,7 +53,7 @@ const DownloadIcon = ({ size, width }: { size: number; width: string }) => (
 
 export default function Home() {
   const rootRef = useRef<HTMLDivElement>(null);
-  const loaderRef = useRef<HTMLDivElement>(null);
+  
 
   useEffect(() => {
     const root = rootRef.current;
@@ -75,7 +74,7 @@ export default function Home() {
 
     // ローディング → 表示開始 → ヒーローの文字を日本語入力風に表示
     cleanups.push(
-      runLoader(loaderRef.current, reduce, timers, () => {
+      runLoader(null, reduce, timers, () => {
         root.classList.add("is-ready");
         if (!reduce) timers.timeout(() => imeType($(".hero-copy"), COPY, timers), 250);
       }),
@@ -160,7 +159,6 @@ export default function Home() {
 
   return (
     <div className="th" ref={rootRef}>
-      <Loader ref={loaderRef} />
 
       <header className="th-header">
         <div className="wrap">

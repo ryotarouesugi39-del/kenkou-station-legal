@@ -6,6 +6,8 @@ export const metadata: Metadata = {
   title: APP_NAME,
 };
 
+const APP_STORE_URL = "https://apps.apple.com/app/id6838240207";
+
 const LINKS = [
   { href: "/apps/pro-yakyu-lineup/support", label: "サポート・よくある質問" },
   { href: "/apps/pro-yakyu-lineup/privacy", label: "プライバシーポリシー" },
@@ -23,7 +25,15 @@ export default function ProYakyuLineupPage() {
       <div className="mb-10">
         <Card>
           <p className="mb-1 font-bold text-[#1C563D]">ダウンロード</p>
-          <p className="text-slate-600">App Storeにて近日公開</p>
+          <p className="mb-4 text-slate-600">iPhoneアプリ（無料）</p>
+          <a
+            href={APP_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full bg-[#1C563D] px-5 py-3 text-sm font-semibold text-white hover:bg-[#164530]"
+          >
+            App Storeで見る →
+          </a>
         </Card>
       </div>
 

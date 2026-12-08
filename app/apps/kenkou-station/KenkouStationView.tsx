@@ -7,7 +7,6 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import { getApp } from "@/config/apps";
-import Loader from "../../_components/Loader";
 import { HEART_PATH, Timers, imeType, runLoader, startSlides, type ImeSegment } from "@/lib/intro";
 import { trackStoreClick } from "@/lib/tiktok";
 import "./kenkou-station.css";
@@ -117,7 +116,7 @@ const DownloadIcon = () => (
 
 export default function KenkouStationView() {
   const rootRef = useRef<HTMLDivElement>(null);
-  const loaderRef = useRef<HTMLDivElement>(null);
+  
 
   useEffect(() => {
     const root = rootRef.current;
@@ -165,7 +164,7 @@ export default function KenkouStationView() {
 
     // ローディング → 表示開始 → タイトルを日本語入力風に表示 → 説明文とボタンを表示
     cleanups.push(
-      runLoader(loaderRef.current, skipIntro, timers, () => {
+      runLoader(null, skipIntro, timers, () => {
         root.classList.add("is-ready");
         const finish = () => root.classList.add("is-typed");
         if (skipIntro) finish();
@@ -323,7 +322,6 @@ export default function KenkouStationView() {
 
   return (
     <div className="ksp" ref={rootRef}>
-      <Loader ref={loaderRef} />
 
       <header>
         <div className="wrap">

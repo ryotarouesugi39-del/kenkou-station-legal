@@ -6,6 +6,8 @@ export const metadata: Metadata = {
   title: "EA CREATOR",
 };
 
+const APP_STORE_URL = "https://apps.apple.com/app/ea-creator/id6836857284";
+
 const LINKS = [
   { href: "/ea-creator/support", label: "サポート・よくある質問" },
   { href: "/ea-creator/privacy", label: "プライバシーポリシー" },
@@ -23,10 +25,16 @@ export default function EaCreatorPage() {
       </p>
 
       <section className="mb-10 rounded-lg border border-slate-200 p-6">
-        <h2 className="mb-3 text-lg font-semibold">使ってみる</h2>
-        <ul className="space-y-2 leading-relaxed">
-          <li className="text-slate-600">iOSアプリ：App Storeにて近日公開</li>
-        </ul>
+        <h2 className="mb-3 text-lg font-semibold">ダウンロード</h2>
+        <p className="mb-4 text-slate-600">iPhoneアプリ（無料）</p>
+        <a
+          href={APP_STORE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-5 py-3 text-sm font-semibold text-white hover:bg-slate-700"
+        >
+          App Storeで見る →
+        </a>
       </section>
 
       <ul className="space-y-3">

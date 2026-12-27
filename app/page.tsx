@@ -349,6 +349,23 @@ export default function Home() {
                 </svg>
               </span>
             </Link>
+            <a className="card reveal" href="https://tokyo-solo-tan.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span className="card-icon card-icon--solo" aria-hidden="true">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f5f0d8" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z" />
+                  <path d="M14 6v12" strokeDasharray="1.5 2" />
+                </svg>
+              </span>
+              <span className="card-body">
+                <span className="card-title">ひとり体験きっぷ</span>
+                <span className="card-desc">東京で1人でも行ける体験のまとめサイト</span>
+              </span>
+              <span className="card-go" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </a>
           </div>
         </section>
 

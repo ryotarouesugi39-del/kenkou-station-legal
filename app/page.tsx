@@ -349,6 +349,26 @@ export default function Home() {
                 </svg>
               </span>
             </Link>
+            <Link className="card reveal" href="/apps/fx-replay">
+              <span className="card-icon card-icon--fx" aria-hidden="true">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f5f0d8" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M6 4v3M6 15v5M18 3v4M18 13v4M10 8v3M10 17v3M14 6v4M14 14v4" />
+                  <rect x="4.5" y="7" width="3" height="8" rx=".6" />
+                  <rect x="8.5" y="11" width="3" height="6" rx=".6" />
+                  <rect x="12.5" y="10" width="3" height="4" rx=".6" />
+                  <rect x="16.5" y="7" width="3" height="6" rx=".6" />
+                </svg>
+              </span>
+              <span className="card-body">
+                <span className="card-title">FXリプレイ練習</span>
+                <span className="card-desc">チャートを1本ずつ進めて売買を練習するアプリ</span>
+              </span>
+              <span className="card-go" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            </Link>
             <a className="card reveal" href="https://tokyo-solo-tan.vercel.app" target="_blank" rel="noopener noreferrer">
               <span className="card-icon card-icon--solo" aria-hidden="true">
                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f5f0d8" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">

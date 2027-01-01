@@ -194,6 +194,7 @@
     background: linear-gradient(155deg, var(--green-2), var(--green)); display: grid; place-items: center;
     box-shadow: inset 0 1px 0 rgba(255,255,255,.35);
   }
+  .th .card-icon--fx { background: linear-gradient(155deg, #5b7394, #34496a); }
   .th .card-icon--solo { background: linear-gradient(155deg, #d98e7c, #b8624f); }
   .th .card-icon--yakyu { background: linear-gradient(155deg, #3f7a5e, #1C563D); }
   .th .card-icon--omiyage { background: linear-gradient(155deg, #c9a27c, #9a7350); }
